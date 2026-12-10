@@ -2,7 +2,7 @@ import type { Genre, Movie, MovieDetails, Paginated } from "../types/movie";
 
 const BASE_URL = "https://api.themoviedb.org/3";
 const API_KEY = import.meta.env.VITE_TMDB_API_KEY as string | undefined;
-
+console.log("TMDB KEY:", API_KEY);
 // An Error that also remembers the HTTP status (404, 401...), so pages can react to it
 export class ApiError extends Error {
   status: number;
